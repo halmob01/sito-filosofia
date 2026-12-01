@@ -110,3 +110,8 @@ Il sito si pubblica con GitHub Pages dal ramo `main`; il file `.nojekyll` serve 
 
 - **Anton** (titoli), **Geist** e **Geist Mono** (interfaccia e numeri), **EB Garamond** (testi da leggere e testo degli esercizi): caratteri con licenza libera SIL Open Font License 1.1. I testi delle licenze sono in `fonts/OFL-*.txt`. I caratteri sono ospitati sul sito stesso: nessun dato degli studenti va a Google Fonts.
 - **GSAP 3.13.0** con il plugin ScrollTrigger (GreenSock), usato per le animazioni dello scorrimento secondo la licenza standard gratuita di GSAP; il testo è in `vendor/gsap/LICENSE.txt`.
+
+
+## Riuso in altri progetti
+
+[Inventario dei componenti riutilizzabili](docs/COMPONENTI-RIUTILIZZABILI.md): API, funzioni, applicazioni, dipendenze e limiti.
